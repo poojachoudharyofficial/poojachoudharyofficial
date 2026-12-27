@@ -10,7 +10,6 @@ I build machine learning projects in Python, from raw data to a working result. 
 
 | Project | What it does | Methods |
 |---|---|---|
-| [Customer Segmentation](https://github.com/poojachoudharyofficial/Customer_segmentation_project) | Groups 24,000 customers by purchases, spend and complaints | K-Means, silhouette score |
 | [Movie Recommender](https://github.com/poojachoudharyofficial/Movie-Recommender-Project-) | Suggests similar films from shared cast and director | TF-IDF, cosine similarity |
 
 ## 📄 Publication
