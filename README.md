@@ -1,16 +1,34 @@
-## Hi there 👋
+![Pooja Choudhary, M.Sc. Artificial Intelligence student at BTU Cottbus-Senftenberg](banner.png)
 
-<!--
-**poojachoudharyofficial/poojachoudharyofficial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Pooja Choudhary 👋
 
-Here are some ideas to get you started:
+**M.Sc. Artificial Intelligence student at BTU Cottbus-Senftenberg · B.E. Computer Science (AI & ML)**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build machine learning projects in Python, from raw data to a working result. I'm looking for AI/ML working student and internship roles in Germany.
+
+## 🧠 Featured projects
+
+| Project | What it does | Methods |
+|---|---|---|
+| [Customer Segmentation](https://github.com/poojachoudharyofficial/Customer_segmentation_project) | Groups 24,000 customers by purchases, spend and complaints | K-Means, silhouette score |
+| [Movie Recommender](https://github.com/poojachoudharyofficial/Movie-Recommender-Project-) | Suggests similar films from shared cast and director | TF-IDF, cosine similarity |
+
+## 📄 Publication
+
+Co-author of a review of machine learning models for real-time traffic prediction and management (CNNs, LSTMs, graph neural networks). IJAECS, Vol. 13, Issue 3, pp. 40-47. [Read the paper](https://ijaecs.iraj.in/paperdetails/22465)
+
+## 💼 Experience
+
+**Data Science Intern, Cognifyz Technologies** (2025): data preprocessing and visualisation in Python.
+
+## 🛠️ Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+
+## 📫 Contact
+
+[LinkedIn](https://www.linkedin.com/in/poojachoudharyofficial/)
