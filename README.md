@@ -15,7 +15,7 @@ I build machine learning projects in Python, from raw data to a working result. 
 
 ## 📄 Publication
 
-Co-author of a review of machine learning models for real-time traffic prediction and management (CNNs, LSTMs, graph neural networks). IJAECS, Vol. 13, Issue 3, pp. 40-47. [Read the paper](https://ijaecs.iraj.in/paperdetails/22465)
+Co-author of a review of machine learning models for real-time traffic prediction and management (CNNs, LSTMs, graph neural networks). IJAECS, Vol. 13, Issue 3, pp. 40-47. [Read the paper](https://www.iraj.in/journal/IJAECS/paperdetails/22465)
 
 ## 💼 Experience
 
