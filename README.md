@@ -11,6 +11,7 @@ I build machine learning projects in Python, from raw data to a working result. 
 | Project | What it does | Methods |
 |---|---|---|
 | [Movie Recommender](https://github.com/poojachoudharyofficial/Movie-Recommender-Project-) | Suggests similar films from shared cast and director | TF-IDF, cosine similarity |
+| [EV Battery Digital Twin](https://github.com/poojachoudharyofficial/ev-battery-digital-twin-matlab) | Compares how three charging habits affect electric car battery life, using NASA data | MATLAB, physics-based model, Monte Carlo |
 
 ## 📄 Publication
 
